@@ -1,4 +1,4 @@
-# public-audit-reports
+# Public Audit Reports 
 
 Public security review reports and security advisories published by
 [ack3](https://ack3.ai) (ACK3 LTD).
@@ -6,10 +6,6 @@ Public security review reports and security advisories published by
 ## Reports
 
 Final reports that clients have agreed to make public, grouped by year.
-
-| Year | Report |
-|------|--------|
-| 2026 | [Axelar app contracts](2026/ack3-axelarapp-contracts-report.pdf) |
 
 ## Security advisories
 
